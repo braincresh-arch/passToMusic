@@ -1,0 +1,151 @@
+/* ===== BASE ===== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #000;
+    color: #fff;
+}
+
+/* ===== NAVBAR ===== */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background-color: #000;
+    border-bottom: 1px solid #111;
+}
+
+nav div:first-child {
+    font-weight: bold;
+    font-size: 18px;
+    color: #b7ff00;
+}
+
+nav a {
+    color: #ccc;
+    text-decoration: none;
+    margin-left: 15px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #b7ff00;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+    padding: 20px;
+    margin: 16px;
+}
+
+/* ===== TITOLI ===== */
+h2 {
+    margin-top: 20px;
+    font-size: 18px;
+    border-left: 4px solid #b7ff00;
+    padding-left: 10px;
+}
+
+/* ===== CARD EVENTI ===== */
+.event-card {
+    background-color: #111;
+    border-radius: 15px;
+    padding: 15px;
+    margin-bottom: 15px;
+    transition: 0.2s;
+}
+
+.event-card:hover {
+    transform: scale(1.02);
+}
+
+/* titolo evento */
+.event-card h3 {
+    margin: 0 0 8px 0;
+}
+
+/* descrizione */
+.event-card p {
+    margin: 5px 0;
+    color: #aaa;
+}
+
+/* creator */
+.event-card small {
+    color: #666;
+}
+
+/* ===== BOTTONI BASE ===== */
+button, a.button, .btn-primary, .btn-danger, .btn-secondary {
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 12px;
+    margin-top: 10px;
+    border: none;
+    transition: 0.2s;
+}
+
+/* ===== BOTTONI TIPOLOGIE ===== */
+
+/* azione principale */
+.btn-primary {
+    background-color: #b7ff00;
+    color: black;
+}
+.btn-primary:hover {
+    background-color: #a0e600;
+}
+
+/* azione pericolosa */
+.btn-danger {
+    background-color: #ff4d4d;
+    color: white;
+}
+.btn-danger:hover {
+    background-color: #e64444;
+}
+
+/* azione secondaria */
+.btn-secondary {
+    background-color: #333;
+    color: white;
+}
+.btn-secondary:hover {
+    background-color: #444;
+}
+
+/* ===== FORM ===== */
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    margin-right: 16px;
+    border-radius: 10px;
+    border: none;
+    background-color: #111;
+    color: white;
+}
+
+/* ===== SEZIONI ===== */
+hr {
+    border: none;
+    border-top: 1px solid #222;
+    margin: 25px 0;
+}
+
+/* ===== MESSAGGI ===== */
+p {
+    color: #aaa;
+}
+
+/* ===== INFO UTENTE ===== */
+.user-info {
+    color: #b7ff00; /* verde evidenziato */
+    font-weight: 500;
+}
+

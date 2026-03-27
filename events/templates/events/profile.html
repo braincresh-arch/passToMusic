@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Profilo</h2>
+<p><strong>Username:</strong> <span class="user-info">{{ user.username }}</span></p>
+<p><strong>Email:</strong> <span class="user-info">{{ user.email }}</span></p>
+<p><strong>Bio:</strong> <span class="user-info"> {{ user.bio }}</span></p>
+
+<!-- BOTTONI -->
+<div>
+    <a href="{% url 'edit_profile' %}" class="btn-primary">Modifica Profilo</a>
+    <a href="{% url 'change_password' %}" class="btn-secondary">Cambia Password</a>
+</div>
+
+<h3>I tuoi eventi</h3>
+
+<div class="grid">
+    {% for event in events %}
+    <div class="card">
+        <h3>{{ event.title }}</h3>
+        <a href="{% url 'edit_event' event.id %}" class="btn-secondary">✏️</a>
+        <a href="{% url 'delete_event' event.id %}" class="btn-danger">🗑️</a>
+    
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}

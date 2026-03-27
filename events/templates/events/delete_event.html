@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>Conferma eliminazione</h2>
+
+<p>Sei sicuro di voler eliminare l'evento:</p>
+<strong>{{ event.title }}</strong>
+
+<form method="POST" action="{% url 'delete_event' event.id %}">
+    {% csrf_token %}
+    <button type="submit" class="btn-danger">Sì, elimina</button>
+</form>
+
+<a href="{% url 'profile' %}" class="btn-secondary">← Annulla</a>
+{% endblock %}

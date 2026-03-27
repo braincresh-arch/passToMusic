@@ -1,0 +1,17 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="{% static 'events/style.css' %}">
+    </head>
+    <body class="container">
+        <h2>Registrati</h2>
+
+        <form method="POST">
+            {% csrf_token %}
+            <input name="username" placeholder="Username">
+            <input type="password" name="password" placeholder="Password">
+            <button class="btn-primary">Registrati</button>
+        </form>
+    </body>
+</html>

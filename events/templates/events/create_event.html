@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Crea Evento</h2>
+
+<form method="POST">
+    {% csrf_token %}
+    <input name="title" placeholder="Titolo">
+    <textarea name="description" placeholder="Descrizione"></textarea>
+    <input type="datetime-local" name="date">
+    <button class="btn-primary">Crea</button>
+</form>
+{% endblock %}

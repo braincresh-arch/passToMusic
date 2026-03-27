@@ -1,0 +1,42 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>I miei eventi</h2>
+
+{% if my_events %}
+    {% for event in my_events %}
+        <div class="event-card">
+            <h3>{{ event.title }}</h3>
+            <p>{{ event.description }}</p>
+            <small>{{ event.date }}</small>
+
+            <br>
+            <a href="{% url 'edit_event' event.id %}" class="btn-secondary">Modifica</a>
+            <a href="{% url 'delete_event' event.id %}" class="btn-danger">Elimina</a>
+        </div>
+    {% endfor %}
+{% else %}
+    <p>Non hai ancora creato eventi.</p>
+{% endif %}
+
+
+<hr>
+
+
+<h2>Eventi disponibili</h2>
+
+{% if other_events %}
+    {% for event in other_events %}
+        <div class="event-card">
+            <h3>{{ event.title }}</h3>
+            <p>{{ event.description }}</p>
+            <small>{{ event.date }}</small>
+            <p>Creato da: {{ event.creator.username }}</p>
+        </div>
+    {% endfor %}
+{% else %}
+    <p>Nessun evento disponibile.</p>
+{% endif %}
+
+{% endblock %}

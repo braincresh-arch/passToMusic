@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>Modifica Evento</h2>
+
+<form method="POST">
+    {% csrf_token %}
+    <input type="text" name="title" value="{{ event.title }}">
+    <textarea name="description">{{ event.description }}</textarea>
+    <input type="date" name="date" value="{{ event.date|date:'Y-m-d' }}">
+    <button type="submit" class="btn-primary">Salva</button>
+    <a href="{% url 'profile' %}" class="btn-secondary">← Torna al profilo</a>
+</form>
+{% endblock %}
